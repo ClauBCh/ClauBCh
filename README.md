@@ -2,7 +2,8 @@
 <h3 align="center">Publicista y científica de datos · Comunicación basada en datos</h3>
 
 <p align="center">
-  <a href="https://claubch.github.io/Git/"><img src="https://img.shields.io/badge/Portafolio-claubch.github.io-d9502b?style=for-the-badge" alt="Portafolio"></a>
+  <a href="https://claubch.github.io/portafolio/"><img src="https://img.shields.io/badge/Portafolio-sitios_web_y_diseño-f472b6?style=for-the-badge" alt="Portafolio"></a>
+  <a href="https://claubch.github.io/Git/"><img src="https://img.shields.io/badge/Ciencia_de_datos-claubch.github.io%2FGit-d9502b?style=for-the-badge" alt="Ciencia de datos"></a>
   <a href="https://www.linkedin.com/in/claudia-barahona-chang-29076a26"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://cycomunicaciones.com"><img src="https://img.shields.io/badge/C%26C_Comunicaciones-16202e?style=for-the-badge" alt="C&C Comunicaciones"></a>
 </p>
@@ -25,6 +26,10 @@
 | [Viviendas en California](https://github.com/ClauBCh/Git/tree/main/regresion/viviendas-california) | Valor de viviendas por distrito | R² 0.85 |
 
 👉 **Ver todo el portafolio:** [github.com/ClauBCh/Git](https://github.com/ClauBCh/Git)
+
+### 🌐 Sitios web que he desarrollado
+
+[cycomunicaciones.com](https://www.cycomunicaciones.com) · [emotrans-chile.cl](https://emotrans-chile.cl) · [manueldmaria.com](https://www.manueldmaria.com) · [findways.cl](https://findways.cl) · [fuvocam.cl](https://www.fuvocam.cl) · [fmerydau.cl](https://fmerydau.cl) · [rsocialista.cl](https://rsocialista.cl) · [Revista ISP (OJS)](https://revista.ispch.gob.cl)
 
 ### 🛠️ Herramientas
 
